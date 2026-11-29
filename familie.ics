@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vanessa und Maximilian//Hochzeit//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vanessa & Maximilian · Standesamtliche Hochzeit
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:familie-20270503@vanessa-maximilian
+DTSTAMP:20261129T160000Z
+DTSTART;TZID=Europe/Berlin:20270503T100000
+DTEND;TZID=Europe/Berlin:20270503T220000
+SUMMARY:Vanessa & Maximilian · Standesamtliche Hochzeit
+LOCATION:Standesamt\, Trausaal Mandlstraße 14\, München
+DESCRIPTION:ca. 10:00 Uhr Treffen bei uns\n10:45 Uhr gemeinsam zum Standesa
+ mt (Mandlstraße 14)\n11:00 Uhr Einlass in den Wartebereich\n11:15 – 11:
+ 30 Uhr Trauung\n11:30 – 12:30 Uhr Fotos & Anstoßen\n12:30 Uhr Essen & T
+ rinken à la carte im Café Reitschule (Königinstraße 34)\nca. 15:00 Uhr
+  zurück zu uns\nab 17:30 Uhr Feier im Innenhof (Königinstraße 27)\n22:0
+ 0 Uhr Schluss\n\nhttps://vanessa-and-maximilian-hochzeit.onepage.me/vaness
+ aandmaximilianstandesamt
+URL:https://vanessa-and-maximilian-hochzeit.onepage.me/vanessaandmaximilian
+ standesamt
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vanessa & Maximilian · Standesamtliche Hochzeit
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

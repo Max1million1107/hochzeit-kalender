@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vanessa und Maximilian//Hochzeit//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Vanessa & Maximilian · Hochzeitsfeier im Innenhof
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:gaeste-20270503@vanessa-maximilian
+DTSTAMP:20261129T160000Z
+DTSTART;TZID=Europe/Berlin:20270503T173000
+DTEND;TZID=Europe/Berlin:20270503T220000
+SUMMARY:Vanessa & Maximilian · Hochzeitsfeier im Innenhof
+LOCATION:Innenhof\, Königinstraße 27\, München
+DESCRIPTION:Ab 17:30 Uhr feiern wir im Innenhof an der Königinstraße 27.\
+ nEinfaches Essen & Trinken im Innenhof.\nToiletten gegenüber vom Milchhä
+ usl (3 Min. zu Fuß).\n22:00 Uhr Schluss\n\nhttps://vanessa-and-maximilian
+ -hochzeit.onepage.me/vanessaandmaximilianstandesamt
+URL:https://vanessa-and-maximilian-hochzeit.onepage.me/vanessaandmaximilian
+ standesamt
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vanessa & Maximilian · Hochzeitsfeier im Innenhof
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
