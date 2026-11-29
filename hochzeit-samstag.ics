@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Vanessa und Maximilian//Hochzeit//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hochzeit Vanessa & Maximilian · Hochzeitstag
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hochzeit-20280701@vanessa-maximilian
+DTSTAMP:20261129T160000Z
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+SUMMARY:Hochzeit Vanessa & Maximilian · Hochzeitstag
+LOCATION:Die Schlossinsel\, Schlossinselstraße 12\, 84169 Altfraunhofen
+DESCRIPTION:Unser Hochzeitstag auf der Schlossinsel: Trauung\, Empfang\, Ka
+ ffee & Süßes\, Menü und Party bis 2 Uhr nachts.\nBitte haltet euch den 
+ ganzen Tag frei – die genauen Uhrzeiten geben wir noch bekannt.\nHotel V
+ ilserwirt: Hauptstraße 19\, 84169 Altfraunhofen (4 Min. zu Fuß)\n\nhttps
+ ://vanessa-and-maximilian-hochzeit.onepage.me/
+URL:https://vanessa-and-maximilian-hochzeit.onepage.me/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hochzeit Vanessa & Maximilian · Hochzeitstag
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
