@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//Vanessa und Maximilian//Hochzeit//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Vanessa & Maximilian · Standesamtliche Hochzeit
+X-WR-CALNAME:Standesamt Vanessa & Maximilian · Trauung & Feier
 BEGIN:VTIMEZONE
 TZID:Europe/Berlin
 BEGIN:DAYLIGHT
@@ -26,7 +26,7 @@ UID:familie-20270503@vanessa-maximilian
 DTSTAMP:20261129T160000Z
 DTSTART;TZID=Europe/Berlin:20270503T100000
 DTEND;TZID=Europe/Berlin:20270503T220000
-SUMMARY:Vanessa & Maximilian · Standesamtliche Hochzeit
+SUMMARY:Standesamt Vanessa & Maximilian · Trauung & Feier
 LOCATION:Standesamt\, Trausaal Mandlstraße 14\, München
 DESCRIPTION:ca. 10:00 Uhr Treffen bei uns\n10:45 Uhr gemeinsam zum Standesa
  mt (Mandlstraße 14)\n11:00 Uhr Einlass in den Wartebereich\n11:15 – 11:
@@ -39,7 +39,7 @@ URL:https://vanessa-and-maximilian-hochzeit.onepage.me/vanessaandmaximilian
  standesamt
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Vanessa & Maximilian · Standesamtliche Hochzeit
+DESCRIPTION:Standesamt Vanessa & Maximilian · Trauung & Feier
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
